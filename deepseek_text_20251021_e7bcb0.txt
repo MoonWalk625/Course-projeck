@@ -1,0 +1,8 @@
+index.html
+services.html
+portfolio.html
+blog.html
+contacts.html
+css/style.css
+css/responsive.css
+js/main.js
